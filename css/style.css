@@ -1,0 +1,141 @@
+:root {
+	--Neutral900: #121212;
+	--Neutral800: #262626;
+	--Neutral500: #717178;
+	--Neutral400: #949497;
+	--Neutral0: #ffffff;
+	--Blue600: #177dff;
+	--Blue400: #4ca6ff;
+	--Red500: #d64d5b;
+	--Green500: #4dd67b;
+	--Yellow400: #f4dc73;
+	font-family: "Sora";
+}
+
+.preset1 {
+	font-size: 40px;
+	font-style: normal;
+	font-weight: 700;
+	line-height: 136%; /* 54.4px */
+	letter-spacing: 0.4px;
+}
+.preset1-regular {
+	font-size: 40px;
+	font-style: normal;
+	font-weight: 400;
+	line-height: 136%; /* 54.4px */
+	letter-spacing: 0.4px;
+}
+.preset1-mobile {
+	font-size: 24px;
+	font-style: normal;
+	font-weight: 700;
+	line-height: 120%; /* 28.8px */
+	letter-spacing: 0.32px;
+}
+.preset1-mobile-regular {
+	font-size: 32px;
+	font-style: normal;
+	font-weight: 400;
+	line-height: 136%; /* 43.52px */
+	letter-spacing: 0.4px;
+}
+
+.preset2 {
+	font-size: 24px;
+	font-style: normal;
+	font-weight: 700;
+	line-height: 100%; /* 24px */
+}
+
+.preset3 {
+	font-size: 20px;
+	font-style: normal;
+	font-weight: 400;
+	line-height: 120%; /* 24px */
+	letter-spacing: -0.6px;
+}
+.preset3-semibold {
+	font-size: 20px;
+	font-style: normal;
+	font-weight: 600;
+	line-height: 120%; /* 24px */
+	letter-spacing: -0.3px;
+}
+.preset3-mobile {
+	font-size: 16px;
+	font-style: normal;
+	font-weight: 400;
+	line-height: 120%; /* 19.2px */
+	letter-spacing: -0.48px;
+}
+
+.preset4 {
+	font-size: 18px;
+	font-style: normal;
+	font-weight: 400;
+	line-height: 120%; /* 21.6px */
+	letter-spacing: -0.6px;
+}
+
+.preset5 {
+	font-size: 16px;
+	font-style: normal;
+	font-weight: 400;
+	line-height: 120%; /* 19.2px */
+	letter-spacing: -0.48px;
+}
+
+.preset6 {
+	font-size: 12px;
+	font-style: normal;
+	font-weight: 400;
+	line-height: 120%; /* 14.4px */
+}
+
+hr {
+	width: 1px;
+	border: none;
+	background-color: var(--Neutral500);
+	align-self: stretch;
+}
+
+.N9 {
+	color: var(--Neutral900);
+}
+
+.N8 {
+	color: var(--Neutral800);
+}
+
+.N5 {
+	color: var(--Neutral500);
+}
+
+.N4 {
+	color: var(--Neutral400);
+}
+
+.N0 {
+	color: var(--Neutral0);
+}
+
+.B6 {
+	color: var(--Blue600);
+}
+
+.B4 {
+	color: var(--Blue400);
+}
+
+.R5 {
+	color: var(--Red500);
+}
+
+.G5 {
+	color: var(--Green500);
+}
+
+.Y4 {
+	color: var(--Yellow400);
+}

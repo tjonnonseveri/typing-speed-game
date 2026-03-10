@@ -1,0 +1,196 @@
+@import url("https://fonts.googleapis.com/css2?family=ADLaM+Display&family=Big+Shoulders:opsz,wght@10..72,100..900&family=Chango&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=DM+Serif+Display:ital@0;1&family=Figtree:ital,wght@0,300..900;1,300..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Karla:ital,wght@0,200..800;1,200..800&family=Kumbh+Sans:wght,YOPQ@100..900,300&family=League+Spartan:wght@100..900&family=Lexend+Deca:wght@100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Public+Sans:ital,wght@0,100..900;1,100..900&family=Sora:wght@100..800&family=Space+Grotesk:wght@300..700&display=swap");
+
+*:not(dialog) {
+	margin: 0;
+	padding: 0;
+}
+
+body {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	background-color: var(--Neutral900);
+	min-height: 100vh;
+	padding: var(--spacing-200, 16px) var(--spacing-200, 16px)
+		var(--spacing-400, 32px) var(--spacing-200, 16px);
+	gap: var(--spacing-400, 32px);
+}
+
+header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	align-self: stretch;
+}
+
+.desktop {
+	display: none;
+}
+
+.record {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 10px;
+}
+
+main {
+	display: flex;
+	height: 706px;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: var(--spacing-400, 32px);
+	flex-shrink: 0;
+	align-self: stretch;
+}
+
+.stat-container {
+	display: flex;
+	padding-bottom: var(--spacing-200, 16px);
+	flex-direction: column;
+	align-items: flex-start;
+	gap: var(--spacing-200, 16px);
+	align-self: stretch;
+}
+
+.stat-top {
+	display: flex;
+	align-items: center;
+	gap: 20px;
+	align-self: stretch;
+	padding: 0px 20;
+}
+
+hr {
+	width: 1px;
+	border: none;
+	background-color: var(--Neutral500);
+	align-self: stretch;
+}
+
+.stat-bottom {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	flex: 1 0 0;
+}
+
+input[type="radio"] {
+	-webkit-appearance: none;
+	-moz-appearance: none;
+	-ms-appearance: none;
+}
+input[type="radio"]:focus-visible {
+	outline: 2px solid var(--Blue400);
+	outline-offset: 2px;
+	border-radius: 4px;
+	padding: 2px 2px 2px 1px;
+}
+
+#easy {
+	content: url(/assets/Button-easy.svg);
+}
+#easy:checked {
+	content: url(/assets/Button-easy-blue.svg);
+}
+
+#medium {
+	content: url(/assets/Button-medium.svg);
+}
+#medium:checked {
+	content: url(/assets/Button-medium-blue.svg);
+}
+
+#hard {
+	content: url(/assets/Button-hard.svg);
+}
+#hard:checked {
+	content: url(/assets/Button-hard-blue.svg);
+}
+
+.wpm {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: var(--spacing-100, 8px);
+	flex: 1 0 0;
+}
+
+.accuracy {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: var(--spacing-100, 8px);
+	flex: 1 0 0;
+}
+
+.time {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: var(--spacing-100, 8px);
+	flex: 1 0 0;
+}
+
+.text-container {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 32px;
+	flex: 1 0 0;
+	align-self: stretch;
+}
+
+dialog {
+	width: 100%;
+	height: 100%;
+	padding: 0px;
+	z-index: 3;
+	background-color: transparent;
+	border: none;
+	backdrop-filter: blur(5px);
+	left: -12px;
+}
+
+.dialog-container {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	gap: var(--spacing-250, 20px);
+	height: 55vh;
+}
+
+.starting {
+	display: flex;
+	padding: var(--spacing-200, 16px) var(--spacing-300, 24px);
+	justify-content: center;
+	align-items: center;
+	gap: var(--spacing-125, 10px);
+	border-radius: var(--corner-radius-12, 12px);
+	background: var(--Blue600);
+	border: none;
+}
+
+.placeholder {
+	position: relative;
+}
+.placeholder::after {
+	position: absolute;
+	left: 10px;
+	top: 2px;
+	content: attr(data-placeholder);
+	pointer-events: none;
+	opacity: 0.5;
+}
+
+.difficulty-radios {
+	display: flex;
+	gap: 4px;
+	width: max-content;
+	align-items: center;
+}
+
+.difficulty-radios * {
+	pointer-events: auto;
+}
